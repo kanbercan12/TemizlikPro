@@ -1,2 +1,2 @@
-2.1.0.0
-Otomatik güncelleme eklendi.
+2.2.0.0
+Canlı test güncellemesi
